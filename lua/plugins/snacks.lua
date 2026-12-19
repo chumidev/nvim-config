@@ -6,8 +6,8 @@ return {
         win = {
           position = "float",
           border = "rounded",
-          height = 0.8,
-          width = 0.8,
+          height = 0.85,
+          width = 0.85,
           padding = true,
           backdrop = 70, -- only works if colorscheme transparency is set to false
           -- window options
@@ -15,16 +15,6 @@ return {
             winhighlight = "NormalFloat:SnacksTerminalFloat,FloatBorder:SnacksTerminalBorder",
           },
         },
-      },
-    },
-    keys = {
-      {
-        "<A-i>",
-        function()
-          Snacks.terminal.toggle()
-        end,
-        desc = "Toggle Terminal",
-        mode = { "n", "t" },
       },
     },
     config = function(_, opts)
